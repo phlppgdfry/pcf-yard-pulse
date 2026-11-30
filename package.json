@@ -19,7 +19,7 @@
   "devDependencies": {
     "@eslint/js": "^9.25.1",
     "@microsoft/eslint-plugin-power-apps": "^0.2.51",
-    "@types/node": "^18.19.86",
+    "@types/node": "^24.0.0",
     "@types/powerapps-component-framework": "^1.3.16",
     "esbuild": "^0.25.12",
     "eslint-plugin-promise": "^7.1.0",
@@ -29,8 +29,14 @@
     "pcf-start": "^1",
     "typescript": "^5.8.3",
     "typescript-eslint": "8.44.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   },
   "private": true,
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "follow-redirects": "^1.16.2",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.1"
+    }
+  }
 }
